@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Todoery Planner</title>
+  <style>
+    :root {
+      --bg: #f4f7fc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #131d33;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #60a5fa;
+        --border: #1e293b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(37, 99, 235, 0.12);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      padding: 4px 12px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    h1 { margin: 12px 0 6px; font-size: 28px; line-height: 1.25; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    h2 { margin-top: 26px; font-size: 18px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      background: rgba(148, 163, 184, 0.15);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Todoery Planner</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 1, 2026 &middot; Package: <code>com.todoery.planner</code></p>
+
+    <p>
+      Todoery Planner ("Todoery", "we") respects your privacy. This Privacy Policy explains how the application handles your data and device permissions.
+    </p>
+
+    <h2>1. Data Storage &amp; Collection</h2>
+    <ul>
+      <li><strong>Local-First Storage:</strong> Your tasks, habits, categories, focus sessions, settings, and attachments (photos, voice recordings, and files) are stored locally on your device.</li>
+      <li><strong>No External Account Server:</strong> Todoery does not require user registration and does not upload your personal planner data to developer-operated servers.</li>
+      <li><strong>User-Initiated Backups:</strong> When you export a backup file, you choose where to store or share it. Please keep your exported backup files private.</li>
+    </ul>
+
+    <h2>2. App Permissions</h2>
+    <ul>
+      <li><strong>Notifications &amp; Exact Alarms (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>USE_FULL_SCREEN_INTENT</code>):</strong> Used only to deliver scheduled task reminders, habit check-ins, and daily briefings.</li>
+      <li><strong>Camera (<code>CAMERA</code>):</strong> Optional. Used only when you capture a photo attachment or scan text into Quick Add. On-device text recognition is performed using Google ML Kit.</li>
+      <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Optional. Used only when you record voice notes for a task.</li>
+      <li><strong>Calendar (<code>READ_CALENDAR</code>):</strong> Optional. Used only when you enable calendar sync to view system calendar events inside Todoery.</li>
+      <li><strong>Biometrics (<code>USE_BIOMETRIC</code>):</strong> Optional. Used only when you enable App Lock to unlock Todoery on your device.</li>
+      <li><strong>Foreground Service (<code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong> Used to keep the Focus Timer and optional ambient audio running reliably during active focus sessions.</li>
+    </ul>
+
+    <h2>3. In-App Purchases</h2>
+    <p>
+      Optional upgrades (<code>todoery_pro</code>) are processed securely by Google Play Billing. Todoery does not collect or store your payment card details. Purchase receipts are verified on-device and stored locally outside Android Auto Backup.
+    </p>
+
+    <h2>4. Children's Privacy</h2>
+    <p>
+      Todoery is a general productivity application and does not knowingly collect personal information from children.
+    </p>
+
+    <h2>5. Contact</h2>
+    <p>
+      If you have any questions about this Privacy Policy, please contact us via
+      <a href="https://github.com/duythangnekosoft/todoery-privacy/issues" target="_blank" rel="noopener noreferrer">GitHub Support</a>.
+    </p>
+  </main>
+</body>
+</html>
